@@ -1,0 +1,23 @@
+# Local AI, agent, and planning material
+.ai/
+.agents/
+.claude/
+.codex/
+docs/ai/
+docs/superpowers/
+.superpowers/sdd/
+**/AGENTS.md
+**/CLAUDE.md
+*.prompt.md
+
+# Local environment and generated output
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+coverage/
+test-results/
+playwright-report/
+

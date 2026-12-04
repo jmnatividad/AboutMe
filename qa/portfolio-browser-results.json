@@ -1,0 +1,413 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "hasName": true,
+      "hasWork": true,
+      "sourceSets": 5,
+      "eagerPreview": "media/visit-camsur-hero.webp",
+      "resumeHref": "media/jeric-marx-natividad-resume.pdf",
+      "emailAction": "Email me ↗",
+      "linkedInAction": "Connect on LinkedIn ↗",
+      "aboutNavHref": "#about",
+      "aboutTrackerHref": "#about",
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "logicalHeadingOutline": true,
+      "visibleLinkLabels": true,
+      "aiPractice": {
+        "count": 4,
+        "labels": [
+          "Explore",
+          "Build",
+          "Test",
+          "Review"
+        ],
+        "visible": true
+      },
+      "naga": {
+        "present": true,
+        "display": "grid",
+        "opacity": "1",
+        "linkHref": "#contact",
+        "linkText": "Request project details ↗",
+        "linkVisible": true
+      },
+      "menu": {
+        "open": true,
+        "focus": "menu-toggle"
+      },
+      "hash": {
+        "top": 182.1875,
+        "offsetTop": 1735,
+        "scrollY": 1553,
+        "scrollHeight": 9789,
+        "viewportHeight": 900,
+        "hash": "#work"
+      },
+      "aboutHash": {
+        "top": 181.5625,
+        "hash": "#about"
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "hasName": true,
+      "hasWork": true,
+      "sourceSets": 5,
+      "eagerPreview": "media/visit-camsur-hero.webp",
+      "resumeHref": "media/jeric-marx-natividad-resume.pdf",
+      "emailAction": "Email me ↗",
+      "linkedInAction": "Connect on LinkedIn ↗",
+      "aboutNavHref": "#about",
+      "aboutTrackerHref": "#about",
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "logicalHeadingOutline": true,
+      "visibleLinkLabels": true,
+      "aiPractice": {
+        "count": 4,
+        "labels": [
+          "Explore",
+          "Build",
+          "Test",
+          "Review"
+        ],
+        "visible": true
+      },
+      "naga": {
+        "present": true,
+        "display": "grid",
+        "opacity": "1",
+        "linkHref": "#contact",
+        "linkText": "Request project details ↗",
+        "linkVisible": true
+      },
+      "menu": {
+        "open": true,
+        "focus": "menu-toggle"
+      },
+      "hash": {
+        "top": 182.203125,
+        "offsetTop": 1797,
+        "scrollY": 1615,
+        "scrollHeight": 9441,
+        "viewportHeight": 900,
+        "hash": "#work"
+      },
+      "aboutHash": {
+        "top": 181.578125,
+        "hash": "#about"
+      },
+      "errors": []
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false,
+      "hasName": true,
+      "hasWork": true,
+      "sourceSets": 5,
+      "eagerPreview": "media/visit-camsur-hero.webp",
+      "resumeHref": "media/jeric-marx-natividad-resume.pdf",
+      "emailAction": "Email me ↗",
+      "linkedInAction": "Connect on LinkedIn ↗",
+      "aboutNavHref": "#about",
+      "aboutTrackerHref": "#about",
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "logicalHeadingOutline": true,
+      "visibleLinkLabels": true,
+      "aiPractice": {
+        "count": 4,
+        "labels": [
+          "Explore",
+          "Build",
+          "Test",
+          "Review"
+        ],
+        "visible": true
+      },
+      "naga": {
+        "present": true,
+        "display": "grid",
+        "opacity": "1",
+        "linkHref": "#contact",
+        "linkText": "Request project details ↗",
+        "linkVisible": true
+      },
+      "menu": null,
+      "hash": {
+        "top": 196.046875,
+        "offsetTop": 1511,
+        "scrollY": 1315,
+        "scrollHeight": 7403,
+        "viewportHeight": 900,
+        "hash": "#work"
+      },
+      "aboutHash": {
+        "top": 196.421875,
+        "hash": "#about"
+      },
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "overflow": false,
+      "hasName": true,
+      "hasWork": true,
+      "sourceSets": 5,
+      "eagerPreview": "media/visit-camsur-hero.webp",
+      "resumeHref": "media/jeric-marx-natividad-resume.pdf",
+      "emailAction": "Email me ↗",
+      "linkedInAction": "Connect on LinkedIn ↗",
+      "aboutNavHref": "#about",
+      "aboutTrackerHref": "#about",
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "logicalHeadingOutline": true,
+      "visibleLinkLabels": true,
+      "aiPractice": {
+        "count": 4,
+        "labels": [
+          "Explore",
+          "Build",
+          "Test",
+          "Review"
+        ],
+        "visible": true
+      },
+      "naga": {
+        "present": true,
+        "display": "grid",
+        "opacity": "1",
+        "linkHref": "#contact",
+        "linkText": "Request project details ↗",
+        "linkVisible": true
+      },
+      "menu": null,
+      "hash": {
+        "top": 196.109375,
+        "offsetTop": 1164,
+        "scrollY": 968,
+        "scrollHeight": 7019,
+        "viewportHeight": 900,
+        "hash": "#work"
+      },
+      "aboutHash": {
+        "top": 195.734375,
+        "hash": "#about"
+      },
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "hasName": true,
+      "hasWork": true,
+      "sourceSets": 5,
+      "eagerPreview": "media/visit-camsur-hero.webp",
+      "resumeHref": "media/jeric-marx-natividad-resume.pdf",
+      "emailAction": "Email me ↗",
+      "linkedInAction": "Connect on LinkedIn ↗",
+      "aboutNavHref": "#about",
+      "aboutTrackerHref": "#about",
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "logicalHeadingOutline": true,
+      "visibleLinkLabels": true,
+      "aiPractice": {
+        "count": 4,
+        "labels": [
+          "Explore",
+          "Build",
+          "Test",
+          "Review"
+        ],
+        "visible": true
+      },
+      "naga": {
+        "present": true,
+        "display": "grid",
+        "opacity": "1",
+        "linkHref": "#contact",
+        "linkText": "Request project details ↗",
+        "linkVisible": true
+      },
+      "menu": null,
+      "hash": {
+        "top": 196.484375,
+        "offsetTop": 1253,
+        "scrollY": 1057,
+        "scrollHeight": 7176,
+        "viewportHeight": 900,
+        "hash": "#work"
+      },
+      "aboutHash": {
+        "top": 195.78125,
+        "hash": "#about"
+      },
+      "errors": []
+    }
+  ],
+  "noJsCheck": {
+    "name": true,
+    "work": true,
+    "contact": true
+  },
+  "reducedCheck": {
+    "name": "Full-Stack Web Developer · AI-Assisted Problem Solver",
+    "revealOpacity": "1"
+  },
+  "caseStudyCheck": [
+    {
+      "width": 390,
+      "videoLoad": {
+        "readyState": 4,
+        "duration": 17.833333
+      },
+      "title": "Selected case studies: What the work had to solve, what I contributed, and what shipped.",
+      "hash": "#visit-camsur",
+      "visitTop": 185.546875,
+      "videoSource": "media/visit-camsur-demo.mp4",
+      "videoPresent": true,
+      "getInTouchHref": "index.html#contact",
+      "logicalHeadingOutline": true,
+      "visibleLinkLabels": true,
+      "fullSizeLinks": 23
+    },
+    {
+      "width": 1440,
+      "videoLoad": {
+        "readyState": 4,
+        "duration": 17.833333
+      },
+      "title": "Selected case studies: What the work had to solve, what I contributed, and what shipped.",
+      "hash": "#visit-camsur",
+      "visitTop": 195.5625,
+      "videoSource": "media/visit-camsur-demo.mp4",
+      "videoPresent": true,
+      "getInTouchHref": "index.html#contact",
+      "logicalHeadingOutline": true,
+      "visibleLinkLabels": true,
+      "fullSizeLinks": 23
+    }
+  ]
+}
